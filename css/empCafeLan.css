@@ -1,0 +1,51 @@
+
+body {
+    padding-bottom: 80px;
+}
+
+/* Navegacion */
+nav{
+    border-radius: 20px;
+    width: 44%;
+    height: 75px;
+    list-style: none;
+    margin: auto;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+nav ul li {
+    float: left;
+    margin: 10px;
+    list-style: none;
+}
+
+/* Imagenes */
+img {
+    background-color: white;
+    border: solid black;
+    border-radius: 60%;
+    width: 30%;
+    margin: auto;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* Pie de página*/
+footer {
+    margin: auto;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 20px;
+    width: 44%;
+    height: 75px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+
+
+
+
